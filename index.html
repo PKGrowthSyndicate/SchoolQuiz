@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Quiz: Countries and Capitals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Ekran wyboru kontynentu -->
+        <div id="continent-screen" class="screen active">
+            <div class="header">
+                <h1>🌍 QUIZ: Countries and Capitals</h1>
+            </div>
+            
+            <div class="content">
+                <div class="goal-section">
+                    <h2>📍 STEP 1: Choose a Continent</h2>
+                    <p>Select the continent you want to learn about:</p>
+                </div>
+
+                <div class="continent-selection">
+                    <button class="continent-button" data-continent="africa">
+                        <span class="continent-icon">🌍</span>
+                        <span class="continent-name">Africa</span>
+                        <span class="continent-count">56 countries</span>
+                    </button>
+                    
+                    <button class="continent-button" data-continent="europe">
+                        <span class="continent-icon">🇪🇺</span>
+                        <span class="continent-name">Europe</span>
+                        <span class="continent-count">44 countries</span>
+                    </button>
+                    
+                    <button class="continent-button" data-continent="asia">
+                        <span class="continent-icon">🌏</span>
+                        <span class="continent-name">Asia</span>
+                        <span class="continent-count">46 countries</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ekran wyboru trybu -->
+        <div id="mode-screen" class="screen">
+            <div class="header">
+                <h1 id="mode-screen-title">Quiz</h1>
+            </div>
+            
+            <div class="content">
+                <div class="goal-section">
+                    <h2>📍 STEP 2: Choose a Quiz Mode</h2>
+                    <p>Quiz contains <strong>3 modes</strong>, each consists of <strong>multiple rounds</strong> with 3 questions each.</p>
+                </div>
+
+                <div class="modes-section">
+                    <div class="button-group">
+                        <button class="mode-button" data-mode="1">Mode 1 — Match</button>
+                        <button class="mode-button" data-mode="2">Mode 2 — Fill: country</button>
+                        <button class="mode-button" data-mode="3">Mode 3 — Fill: capital</button>
+                    </div>
+                    
+                    <div style="margin-top: 20px;">
+                        <button class="secondary-button" id="back-to-continent-btn">← Back to Continent Selection</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ekran quizu -->
+        <div id="quiz-screen" class="screen">
+            <div class="header">
+                <h1 id="quiz-title">Quiz</h1>
+                <div class="quiz-info">
+                    <span id="mode-name"></span> | Round <span id="round-number">1</span>
+                </div>
+            </div>
+            
+            <div class="content">
+                <div id="quiz-content"></div>
+                
+                <div class="button-group">
+                    <button class="action-button" id="submit-button">Check Answers</button>
+                    <button class="secondary-button" id="exit-quiz-btn">Exit</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ekran wyników -->
+        <div id="results-screen" class="screen">
+            <div class="header">
+                <h1>Round Results</h1>
+            </div>
+            
+            <div class="content">
+                <div id="results-content"></div>
+                
+                <div class="button-group">
+                    <button class="action-button" id="next-button">Next →</button>
+                    <button class="secondary-button" id="finish-quiz-btn">Finish</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
